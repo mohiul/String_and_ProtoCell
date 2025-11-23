@@ -1,0 +1,4 @@
+// Shift with empty pattern
+sitei 0 <cccccc>
+shiftr 0 <>
+

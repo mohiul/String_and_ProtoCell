@@ -1,0 +1,11 @@
+// E12: choco + h + o -> chho + coo
+sitei 0 <choco>
+sitei 1 <h>
+sitei 2 <o>
+shiftr 0 <oco> // 0 = ch|oco
+cut 0 3
+joinr 0 1 
+joinr 0 2
+shiftr 3 <co> // 3 = o|co
+cut 3 4       // 3 = o 4 = co
+joinl 3 4     // 3 = coo

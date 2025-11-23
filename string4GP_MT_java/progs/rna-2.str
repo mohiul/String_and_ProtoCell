@@ -1,0 +1,22 @@
+// Copy RNA with symmetric shift and arbitrary bases.
+sitei 0 <chho*chho>
+
+shiftr 0 <chho>
+jumpf joinr 4
+cut 0 3
+shiftl 0 <chho>
+cut 0 1
+sitei 4 <chho>
+joinr 6 4
+sitei 5 1
+jumpf 0
+joinr 6 5
+joinr 2 0
+joinr 2 1
+move 3 0
+jump shiftr -1
+
+joinr 2 0
+sitei 4 <chho>
+jumpf 0
+joinr 6 4

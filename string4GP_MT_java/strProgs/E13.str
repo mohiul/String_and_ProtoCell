@@ -1,0 +1,18 @@
+sitei 0 <chhh>
+jumpf 0
+shiftr 0 <chh>
+jumpf sitei 2
+sitei 2 <o>
+jumpf 0
+cut 0 1
+joinr 0 2
+move 1 0
+jump jumpf -1
+sitei 2 <o>
+jumpf 0
+match 0 <chhh>
+jumpf 0
+shiftr 0 <>
+shiftl 0 <h>
+cut 0 1
+joinr 0 2

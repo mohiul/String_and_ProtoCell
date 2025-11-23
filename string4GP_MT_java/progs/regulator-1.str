@@ -1,0 +1,7 @@
+// p* + p -> pp* if no <n> present
+sensei <n>
+jumpt <h>
+sitei 0 <pp*>
+sitee 1 <p>
+joinr 0 1
+label <n>

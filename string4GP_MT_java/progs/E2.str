@@ -1,0 +1,6 @@
+// pochho + chho -> pochhoch + ho
+sitei 0 <pochho>
+sitei 1 <chho>
+shiftr 1 <ho>
+cut 1 2
+joinr 0 1

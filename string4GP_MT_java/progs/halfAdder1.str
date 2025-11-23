@@ -1,0 +1,29 @@
+sitei 0 <cc>
+jumpf sitei 3
+sitei 1 <c>
+sitei 2 <c>
+joinr 1 2
+emit 1
+
+sitei 0 <ch>
+jumpf sitei 3
+sitei 1 <h>
+sitei 2 <c>
+joinr 1 2
+emit 1
+
+sitei 0 <hc>
+jumpf sitei 3
+sitei 1 <h>
+sitei 2 <c>
+joinr 1 2
+emit 1
+
+sitei 0 <hh>
+jumpf emit
+sitei 1 <c>
+sitei 2 <h>
+joinr 1 2
+emit 1
+
+emit

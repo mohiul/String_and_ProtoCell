@@ -1,0 +1,10 @@
+sitei 0 <choco>
+sitei 1 <h>
+sitei 2 <o>
+shiftr 0 <oco>
+cut 0 3
+joinr 0 1 
+joinr 0 2
+shiftr 3 <co>
+cut 3 4
+joinl 3 4

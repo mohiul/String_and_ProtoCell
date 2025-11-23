@@ -1,0 +1,4 @@
+// E9: pochoco(chh)_n h -> pochoco + (chh)_n h
+sitei 0 <pochocochhh>
+shiftr 0 <chh>
+cut 0 1

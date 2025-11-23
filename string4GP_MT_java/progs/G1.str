@@ -1,0 +1,7 @@
+// Polymerize: (chh)_n + chh -> (chh)_(n+1)
+sitei 0 <*chh>
+jumpf 0
+sitei 1 <chh>
+jumpf 0
+joinr 0 1 
+

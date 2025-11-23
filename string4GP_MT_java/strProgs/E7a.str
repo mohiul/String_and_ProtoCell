@@ -1,0 +1,5 @@
+sitei 0 <pochoco>
+sitei 1 <chho>
+shiftr 1 <o>
+cut 1 2
+joinr 0 1

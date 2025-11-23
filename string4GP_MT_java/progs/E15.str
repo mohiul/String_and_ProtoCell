@@ -1,0 +1,4 @@
+// E15: po + pochhochncchonn -> popochhochncchonn
+sitei 0 <po>
+sitei 1 <pochhochncchonn>
+joinr 0 1

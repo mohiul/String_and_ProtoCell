@@ -1,0 +1,6 @@
+// E1: chho + popopochhochncchonn -> pochho + popochhochncchonn
+sitei 0 <chho>
+sitei 1 <pochhochncchonn>
+shiftr 1 <chho>
+cut 1 2
+joinr 1 0

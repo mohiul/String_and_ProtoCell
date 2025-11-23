@@ -1,0 +1,7 @@
+// ono -> oo + n
+sitei 0 <ono>
+shiftr 0 <n>
+cut 0 1
+shiftr 1 <o>
+cut 1 2
+joinr 0 2

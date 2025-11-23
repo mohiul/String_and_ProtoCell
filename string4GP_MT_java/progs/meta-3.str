@@ -1,0 +1,10 @@
+// chh + o ==> c + hho
+sitei 0 <chh>    // 0 = chh
+shiftr 0 <h>     // 0 = c|hh
+cut 0 1          // 0 = c 1 = hh
+sitei 2 <o>      // 0 = c 1 = hh 2 = o
+joinr 1 2        // 0 = c 1 = hho
+
+
+
+ 

@@ -1,0 +1,4 @@
+// E17: pochhochn + cchnn -> pochhochncchnn
+sitei 0 <pochhochn>
+sitei 1 <cchnn>
+joinr 0 1

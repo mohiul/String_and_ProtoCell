@@ -1,0 +1,5 @@
+sitei 0 <c*>
+sitei 1 <n*>
+sitei 2 <p*>
+joinr 0 1
+joinr 0 2

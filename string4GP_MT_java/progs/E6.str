@@ -1,0 +1,7 @@
+// E6: pocho + coo -> pochoco + o
+sitei 0 <coo>
+sitei 1 <pocho>
+shiftr 0 <o>
+shiftr 0 <o>
+cut 0 2
+joinr 1 0

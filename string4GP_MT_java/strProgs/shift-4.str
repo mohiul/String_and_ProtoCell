@@ -1,0 +1,6 @@
+sitei 0 <ch*ch>
+label <h>
+shiftr 0 <?>
+jumpf <n>
+jump <h>
+label <n>

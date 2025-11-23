@@ -1,0 +1,39 @@
+sitei 1 <c>
+sitei 2 1
+
+sitei 4 1
+sitei 5 2
+
+//special case 1, 1, ...
+sitei 3 <h>
+joinr 0 3
+joinr 0 1
+sitei 3 <h>
+joinr 0 3
+joinr 0 2
+
+//loop starts 1, 1, 2, ...
+shiftr 5
+shiftl 5 <c>
+jumpf joinr 1
+sitei 3 <c>
+joinr 2 3
+jump shiftl -1
+
+joinr 6 4
+joinr 6 5
+
+move 2 4
+
+shiftr 6
+shiftl 6 <c>
+jumpf sitei 2
+sitei 3 <c>
+joinr 5 3
+jump shiftl -1
+
+sitei 3 <h>
+joinr 0 3
+joinr 0 6
+
+jump shiftr -2

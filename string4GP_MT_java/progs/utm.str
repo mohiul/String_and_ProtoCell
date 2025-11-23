@@ -1,0 +1,107 @@
+sitei 1 <oco>
+//Initially at state 0
+shiftr 1 <c>
+
+sitei 7 <oho>
+//Initially move tape right
+shiftr 7 <h>
+
+// Read an initial cc
+sitei 2 <cccc*>
+shiftr 2 <?>
+shiftr 2 <?>
+shiftr 2 <?>
+shiftr 2 <?>
+
+//Loop should come here
+cut 2 3
+shiftr 3 <?>
+cut 3 4
+
+shiftr 1 <o>
+jumpt shiftl 0
+jump shiftl 3
+
+jump cut -2
+
+//State 0, Read c from tape
+shiftl 3 <c>
+jumpt shiftr 0
+
+//State 0, Read h from tape
+shiftl 3 <h>
+jumpt shiftl 4
+
+//State 0, Read o from tape
+shiftl 3 <o>
+jumpt shiftl 4
+
+//State 1, Read c from tape
+shiftl 3 <c>
+jumpt shiftl 4
+
+//State 1, Read h from tape
+shiftl 3 <h>
+jumpt shiftr 4
+
+//State 1, Read o from tape
+shiftl 3 <o>
+jumpt shiftl 3
+
+jump jump -2
+
+//(0,c): (1,h, 1)
+shiftr 1 <o>
+sitei 5 <h>
+jump emit 0
+
+//(0,h): (0,o,-1)
+shiftl 1 <c>
+sitei 5 <o>
+shiftr 7 <o>
+jump emit 0
+
+//(0,o): (0,h,-1)
+shiftl 1 <c>
+sitei 5 <h>
+shiftr 7 <o>
+jump emit 0
+
+jump jump -5
+
+//(1,c): (0,o,-1)
+shiftl 1 <c>
+sitei 5 <o>
+shiftr 7 <o>
+jump emit 0
+
+//(1,h): (1,o, 1)
+shiftr 1 <o>
+sitei 5 <o>
+jump emit 0
+
+//(1,o): (0,c, 1)
+shiftl 1 <c>
+sitei 5 <c>
+jump emit 0
+
+emit 3
+joinr 2 5
+joinr 2 4
+shiftl 2 <?>
+
+shiftl 7 <h>
+jumpt shiftl 0
+shiftr 2 <?>
+jump jump -5
+
+shiftl 2 <?>
+jump jump -2
+
+//end
+
+//move to state 1
+//shiftr 1 <o>
+
+//move to state 0
+//shiftl 1 <c>

@@ -1,0 +1,17 @@
+// Remove o before h
+sitei 0 <*h*>
+shiftr 0 <o>
+jumpf shiftr 2
+cut 0 1
+shiftr 1 <h>
+cut 1 2
+joinr 0 2
+jump emit
+
+// Insert o before h
+shiftr 0 <h>
+cut 0 1
+sitei 2 <o>
+joinr 0 2
+joinr 0 1
+emit

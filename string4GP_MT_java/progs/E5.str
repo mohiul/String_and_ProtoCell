@@ -1,0 +1,7 @@
+// E5: pochho + ho -> pocho + hho
+sitei 0 <pochho>
+sitei 2 <ho>
+shiftr 0 <hho>
+cut 0 1
+//sitee 1
+joinr 0 2

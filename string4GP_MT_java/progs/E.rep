@@ -1,0 +1,256 @@
+Processing: 'progs/E.test'.
+CYT: 200 * coo
+CYT: 200 * popopochhochnho
+ECM: 200 * h
+ECM: 200 * n
+ECM: 200 * coo
+ECM: 500 * chho
+Enzyme: 1 * strProgs/E1
+Enzyme: 1 * strProgs/E2
+Enzyme: 1 * strProgs/E3
+Enzyme: 1 * strProgs/E4
+Enzyme: 1 * strProgs/E5
+Enzyme: 1 * strProgs/E6
+Enzyme: 1 * strProgs/E7
+Enzyme: 1 * strProgs/E8
+Enzyme: 1 * strProgs/E9
+Enzyme: 1 * strProgs/E10
+Enzyme: 1 * strProgs/E11
+Enzyme: 1 * strProgs/E12
+Enzyme: 1 * strProgs/E13
+Enzyme: 1 * strProgs/E14
+100 cycles.
+
+strProgs/E1:
+  0  sitei 0 chho
+  1  sitei 1 popopochhochncchonn
+  2  shiftr 1 po
+  3  cut 1 2
+  4  joinr 1 0
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC AUC CAU CAU CUG CCC
+  1    ACGUCAUG AAGCU UAAUA AUUAC CGA CUG CGA CUG CGA CUG AUC CAU CAU CUG AUC CAU GCU AUC AUC CAU CUG GCU GCU CCC
+  2    AAAUAUUU AAGCU UAUAA AUUAC CGA CUG CCC
+  3    AUCGAUCG AAGCU CAAAA AAGCU AGUAA
+  4    GAUCGAUC AAGCU UAAUA AAGCU AAAAA
+
+strProgs/E2:
+  0  sitei 0 pochho
+  1  sitei 1 chho
+  2  shiftr 1 ho
+  3  cut 1 2
+  4  joinr 0 1
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC CGA CUG AUC CAU CAU CUG CCC
+  1    ACGUCAUG AAGCU AUUAA AUUAC AUC CAU CAU CUG CCC
+  2    AAAUAUUU AAGCU UUAAA AUUAC CAU CUG CCC
+  3    AUCGAUCG AAGCU UUAAA AAGCU AUUAC
+  4    GAUCGAUC AAGCU AAAAA AAGCU UAUAA
+
+strProgs/E3:
+  0  sitei 0 pochhoch
+  1  sitei 1 n
+  2  joinr 0 1
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC CGA CUG AUC CAU CAU CUG AUC CAU CCC
+  1    ACGUCAUG AAGCU UAUAA AUUAC GCU CCC
+  2    GAUCGAUC AAGCU AAAAA AAGCU AAUUA
+
+strProgs/E4:
+  0  sitei 0 pochhochn
+  1  shiftr 0 chn
+  2  cut 0 1
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC CGA CUG AUC CAU CAU CUG AUC CAU GCU CCC
+  1    AAAUAUUU AAGCU AAAAA AUUAC AUC CAU GCU CCC
+  2    AUCGAUCG AAGCU AAAAA AAGCU CAAAA
+
+strProgs/E5:
+  0  sitei 0 pochho
+  1  sitei 2 ho
+  2  shiftr 0 hho
+  3  cut 0 1
+  4  joinr 0 2
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC CGA CUG AUC CAU CAU CUG CCC
+  1    ACGUCAUG AAGCU AAUUC AUUAC CAU CUG CCC
+  2    AAAUAUUU AAGCU AAAAA AUUAC CAU CAU CUG CCC
+  3    AUCGAUCG AAGCU AAAAA AAGCU AUUAA
+  4    GAUCGAUC AAGCU AAAAA AAGCU AUUCA
+
+strProgs/E6:
+  0  sitei 0 coo
+  1  sitei 1 pocho
+  2  shiftr 0 o
+  3  shiftr 0 o
+  4  cut 0 2
+  5  joinr 1 0
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC AUC CUG CUG CCC
+  1    ACGUCAUG AAGCU UAAAU AUUAC CGA CUG AUC CAU CUG CCC
+  2    AAAUAUUU AAGCU AAAAA AUUAC CUG CCC
+  3    AAAUAUUU AAGCU AAAAA AUUAC CUG CCC
+  4    AUCGAUCG AAGCU AAAAA AAGCU ACUUA
+  5    GAUCGAUC AAGCU AACAA AAGCU AAAAA
+
+strProgs/E7:
+  0  sitei 0 pochoco
+  1  sitei 1 chho
+  2  shiftr 1 o
+  3  cut 1 2
+  4  joinr 0 1
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC CGA CUG AUC CAU CUG AUC CUG CCC
+  1    ACGUCAUG AAGCU AUAUA AUUAC AUC CAU CAU CUG CCC
+  2    AAAUAUUU AAGCU CAAAA AUUAC CUG CCC
+  3    AUCGAUCG AAGCU CAAAA AAGCU UCAAU
+  4    GAUCGAUC AAGCU AAAAA AAGCU AAACA
+
+strProgs/E8:
+  0  sitei 0 pochoco*chh
+  1  sitei 1 h
+  2  joinr 0 1
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC CGA CUG AUC CAU CUG AUC CUG UUU AUC CAU CAU CCC
+  1    ACGUCAUG AAGCU AUUAA AUUAC CAU CCC
+  2    GAUCGAUC AAGCU AAAAA AAGCU UUAAA
+
+strProgs/E9:
+  0  sitei 0 pochoco*chhh
+  1  shiftr 0 chh
+  2  cut 0 1
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC CGA CUG AUC CAU CUG AUC CUG UUU AUC CAU CAU CAU CCC
+  1    AAAUAUUU AAGCU AAAAA AUUAC AUC CAU CAU CCC
+  2    AUCGAUCG AAGCU AAAAA AAGCU AAAAC
+
+strProgs/E10:
+  0  sitei 0 pochoco
+  1  shiftr 0 ch
+  2  cut 0 1
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC CGA CUG AUC CAU CUG AUC CUG CCC
+  1    AAAUAUUU AAGCU AAAAA AUUAC AUC CAU CCC
+  2    AUCGAUCG AAGCU AAAAA AAGCU AUUAA
+
+strProgs/E11:
+  0  sitei 0 po
+  1  sitei 1 popochhochncchonn
+  2  joinr 0 1
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC CGA CUG CCC
+  1    ACGUCAUG AAGCU AUUAA AUUAC CGA CUG CGA CUG AUC CAU CAU CUG AUC CAU GCU AUC AUC CAU CUG GCU GCU CCC
+  2    GAUCGAUC AAGCU AAAAA AAGCU UAAAU
+
+strProgs/E12:
+  0  sitei 0 choco
+  1  sitei 1 h
+  2  sitei 2 o
+  3  shiftr 0 oco
+  4  cut 0 3
+  5  joinr 0 1
+  6  joinr 0 2
+  7  shiftr 3 co
+  8  cut 3 4
+  9  joinl 3 4
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC AUC CAU CUG AUC CUG CCC
+  1    ACGUCAUG AAGCU AUAUA AUUAC CAU CCC
+  2    ACGUCAUG AAGCU AUUCA AUUAC CUG CCC
+  3    AAAUAUUU AAGCU AAAAA AUUAC CUG AUC CUG CCC
+  4    AUCGAUCG AAGCU AAAAA AAGCU AAUCG
+  5    GAUCGAUC AAGCU AAAAA AAGCU UAUAA
+  6    GAUCGAUC AAGCU AAAAA AAGCU AACAC
+  7    AAAUAUUU AAGCU UGCAA AUUAC AUC CUG CCC
+  8    AUCGAUCG AAGCU AUUUG AAGCU GUGAU
+  9    CGAUCGAU AAGCU CCAUU AAGCU ACCUG
+
+strProgs/E13:
+  0  sitei 0 chhh
+  1  jumpf +0 [18]
+  2  shiftr 0 chh
+  3  jumpf sitei +2 [10]
+  4  sitei 2 o
+  5  jumpf +0 [18]
+  6  cut 0 1
+  7  joinr 0 2
+  8  move 1 0
+  9  jump jumpf -1 [5]
+  10  sitei 2 o
+  11  jumpf +0 [18]
+  12  match 0 chhh
+  13  jumpf +0 [18]
+  14  shiftr 0 
+  15  shiftl 0 h
+  16  cut 0 1
+  17  joinr 0 2
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC AUC CAU CAU CAU CCC
+  1    UGUGUGUG UAAGC UUCCA
+  2    AAAUAUUU AAGCU AAAAA AUUAC AUC CAU CAU CCC
+  3    UGUGUGUG AGCUG ACGUCAUG UAAGC GCUUG
+  4    ACGUCAUG AAGCU CCAAA AUUAC CUG CCC
+  5    UGUGUGUG UAAGC GUACA
+  6    AUCGAUCG AAGCU AAAAA AAGCU ACAAA
+  7    GAUCGAUC AAGCU AAAAA AAGCU UAUUU
+  8    AAAAGGGG AAGCU AUUAA AAGCU AAAAA
+  9    ACACACAC AGCUG UGUGUGUG UAAGC CAAUU
+  10    ACGUCAUG AAGCU UCAAU AUUAC CUG CCC
+  11    UGUGUGUG UAAGC GAAUC
+  12    GUGUGUGU AAGCU AAAAA AUUAC AUC CAU CAU CAU CCC
+  13    UGUGUGUG UAAGC GUUUA
+  14    AAAUAUUU AAGCU AAAAA AUUAC CCC
+  15    UUUUAAAA AAGCU AAAAA AUUAC CAU CCC
+  16    AUCGAUCG AAGCU AAAAA AAGCU AUUAA
+  17    GAUCGAUC AAGCU AAAAA AAGCU UUAUU
+
+strProgs/E14:
+  0  sitei 0 chn
+  1  shiftr 0 hn
+  2  cut 0 1
+  3  shiftr 1 n
+  4  cut 1 2
+  5  sitei 3 hho
+  6  joinr 0 3
+
+Genome:
+  0    ACGUCAUG AAGCU AAAAA AUUAC AUC CAU GCU CCC
+  1    AAAUAUUU AAGCU AAAAA AUUAC CAU GCU CCC
+  2    AUCGAUCG AAGCU AAAAA AAGCU UAUAA
+  3    AAAUAUUU AAGCU AAUAU AUUAC GCU CCC
+  4    AUCGAUCG AAGCU AAAAC AAGCU AACUU
+  5    ACGUCAUG AAGCU UGCAA AUUAC CAU CAU CUG CCC
+  6    GAUCGAUC AAGCU AAAAA AAGCU UAUUG
+
+Execution:
+Cyt (3600):  c=600  h=800  n=200  o=1400  p=600  s=0
+ECM (3000):  c=700  h=1200  n=200  o=900  p=0  s=0
+Tot: 6600
+
+Cyt: 200*coo 200*popopochhochnho 
+ECM: 200*coo 500*chho 200*h 200*n 
+
+Cyt (3600):  c=600  h=800  n=200  o=1400  p=600  s=0
+ECM (3000):  c=700  h=1200  n=200  o=900  p=0  s=0
+Tot: 6600
+
+Final vs initial cytoplasm:
+
+Final vs initial ECM:
+
+Runs:  strProgs/E1=0  strProgs/E2=0  strProgs/E3=0  strProgs/E4=0  strProgs/E5=0  strProgs/E6=0  strProgs/E7=0  strProgs/E8=0  strProgs/E9=0  strProgs/E10=0  strProgs/E11=0  strProgs/E12=0  strProgs/E13=0  strProgs/E14=0
+Rate:  0/1400 = 0.0%.
+Execution time: 8 msec

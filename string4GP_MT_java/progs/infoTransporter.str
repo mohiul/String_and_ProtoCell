@@ -1,0 +1,6 @@
+sensee <pchnops>
+jumpf show
+sitei 0 <c*>
+sitei 1 <n*>
+joinr 0 1
+show 0

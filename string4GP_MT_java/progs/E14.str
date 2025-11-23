@@ -1,0 +1,9 @@
+// E14: chn + hho -> chn + h + n (in ECM)
+sitei 0 <chn>
+shiftr 0 <hn>
+cut 0 1
+shiftr 1 <n>
+cut 1 2
+//sitee 2
+sitei 3 <hho>
+joinr 0 3

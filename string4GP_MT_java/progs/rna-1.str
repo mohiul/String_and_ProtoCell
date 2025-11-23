@@ -1,0 +1,24 @@
+// Copy RNA
+sitei 0 <chho*chho>
+
+shiftr 0 <cc*nn>
+jumpf sitei 2
+cut 0 1
+sitei 5 0
+jumpf sitei 1
+joinr 4 5
+joinr 2 0
+move 1 0
+
+shiftr 0 <chho>
+jumpf 0
+cut 0 1
+sitei 5 0
+joinr 4 5
+joinr 2 0
+move 1 0
+jump shiftr -2
+
+sitei 5 0
+joinr 4 5
+joinr 2 0

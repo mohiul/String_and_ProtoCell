@@ -1,0 +1,7 @@
+// E7a: pochoco + chho -> pochocochh + o
+// The "base case", with no chh.
+sitei 0 <pochoco>
+sitei 1 <chho>
+shiftr 1 <o>
+cut 1 2         // 1=chh 2=o
+joinr 0 1

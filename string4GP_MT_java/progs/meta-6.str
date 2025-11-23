@@ -1,0 +1,4 @@
+// ch + h -> chh
+sitei 0 <ch>
+sitei 1 <h>
+joinr 0

@@ -1,0 +1,7 @@
+// E7b: pochoco(chh)_n + chho -> pochoco(chh)_(n+1) + o
+// The "inductive case", adding one chh group.
+sitei 0 <pochoco*chh>
+sitei 1 <chho>
+shiftr 1 <o>
+cut 1 2         // 1=chh 2=o
+joinr 0 1

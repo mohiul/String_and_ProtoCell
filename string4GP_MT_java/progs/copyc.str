@@ -1,0 +1,8 @@
+sitei 0 <ccccccccccc>
+shiftr 0
+shiftl 0 <c>
+jumpf emit
+sitei 2 <c>
+joinr 1 2
+jump shiftl -1
+emit

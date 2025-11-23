@@ -1,0 +1,4 @@
+// Convert cn to cnp
+sitei 0 <cn>
+sitei 1 <p>
+joinr 0 1

@@ -1,0 +1,62 @@
+sitei 0 <*cc*nn*>
+shiftl 0
+shiftr 0 <cc*nn>
+jumpf match 2
+cut 0 1
+match 0 <cc*nn>
+jumpf emit
+move 1 2
+move 0 1
+move 2 0
+jump shiftl
+emit 0
+shiftr 1 <cc*nn>
+cut 1 0
+
+shiftl 1
+shiftr 1 <nnn*>
+jumpf shiftr 2
+shiftr 1 <n>
+shiftr 1 <n>
+jump cut
+shiftr 1 <nnc*>
+jumpf shiftr 2
+shiftr 1 <n>
+shiftr 1 <c>
+jump cut
+shiftr 1 <nnh*>
+jumpf shiftr 2
+shiftr 1 <n>
+shiftr 1 <h>
+jump cut
+shiftr 1 <nno*>
+jumpf shiftr 2
+shiftr 1 <n>
+shiftr 1 <o>
+jump cut
+shiftr 1 <nnp*>
+jumpf shiftr 2
+shiftr 1 <n>
+shiftr 1 <p>
+jump cut
+shiftr 1 <nns*>
+jumpf match
+shiftr 1 <n>
+shiftr 1 <s>
+
+match 1 <cc*nn>
+jumpf emit
+jump joinr
+emit 1
+
+cut 1 2
+emit 2
+joinr 7 1
+jump shiftl -2
+
+match 0 <cc*nn>
+jumpf emit
+shiftr 0 <cc*nn>
+jumpf match -3
+joinr 7 0
+emit

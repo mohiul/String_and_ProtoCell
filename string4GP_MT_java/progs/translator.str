@@ -1,0 +1,39 @@
+// Copy RNA
+// sitei 0 <ccohnncconn*>
+sitei 6 <*ccohnncconncchnncchonncconn*cchonncchnnccohnncconncchonn*>
+
+shiftr 6 <ccohnncconncchnncchonncconn>
+shiftr 6 <cc*nn>
+shiftr 6 <cc*nn>
+shiftr 6 <cc*nn>
+shiftr 6 <cc*nn>
+shiftr 6 <cc*nn>
+cut 6 0
+
+shiftr 0 <cchonncchnnccohnncconncchonn>
+cut 0 7
+shiftl 0
+
+shiftr 0 <cc*nn>
+jumpf sitei 2
+cut 0 1
+sitei 5 0
+jumpf sitei 1
+joinr 4 5
+joinr 2 0
+move 1 0
+
+shiftr 0 <cc*nn>
+jumpf sitei 2
+cut 0 1
+sitei 5 0
+joinr 4 5
+joinr 2 0
+move 1 0
+jump shiftr -2
+
+sitei 5 0
+joinr 4 5
+joinr 2 0
+joinr 6 2
+joinr 6 7

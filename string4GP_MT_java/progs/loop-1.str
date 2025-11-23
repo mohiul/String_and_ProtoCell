@@ -1,0 +1,8 @@
+// Loop test
+sitei 0 <cccccccccc>
+shiftr 0 <?>
+jumpf 0
+cut 0 1
+emit 0
+move 1 0
+jump shiftr -1

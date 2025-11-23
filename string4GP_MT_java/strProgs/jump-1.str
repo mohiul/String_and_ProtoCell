@@ -1,0 +1,4 @@
+sitei 0 <chnoop>
+shiftr 0 <?>
+jumpt shiftr -1
+shiftr 0 <>

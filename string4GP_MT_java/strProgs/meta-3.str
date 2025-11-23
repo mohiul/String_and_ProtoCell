@@ -1,0 +1,6 @@
+sitei 0 <chh>
+shiftr 0 <h>
+cut 0 1
+sitei 2 <o>
+joinr 1 2
+ 

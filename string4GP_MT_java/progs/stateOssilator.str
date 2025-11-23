@@ -1,0 +1,17 @@
+// Remove o before h
+sitei 0 <*cchonncchnncchonncchnncchonncchnncchonncchnncchonnccohnncchnncconnccohnncconncchnnccohnncchonncconncchnnccohnncchonn*>
+shiftr 0 <cchnncchonncconnccohnncchonncconnccohnncchonn>
+jumpf shiftr 2
+cut 0 1
+shiftr 1 <cchonncchnncchonncchnncchonncchnncchonncchnncchonnccohnncchnncconnccohnncconncchnnccohnncchonncconncchnnccohnncchonn>
+cut 1 2
+joinr 0 2
+jump emit
+
+// Insert o before h
+shiftr 0 <cchonncchnncchonncchnncchonncchnncchonncchnncchonnccohnncchnncconnccohnncconncchnnccohnncchonncconncchnnccohnncchonn>
+cut 0 1
+sitei 2 <cchnncchonncconnccohnncchonncconnccohnncchonn>
+joinr 0 2
+joinr 0 1
+emit

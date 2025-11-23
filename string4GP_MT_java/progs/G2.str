@@ -1,0 +1,4 @@
+// Cap polymers: (chh)_n + p -> (chh)_n p
+sitei 0 <*chh>
+sitei 1 <p>
+joinr 0 1 

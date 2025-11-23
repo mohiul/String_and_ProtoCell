@@ -1,0 +1,13 @@
+sitei 0 <*chh>
+jumpf 0
+sitei 1 <chh>
+jumpf 0
+joinr 0 1 
+cut 0 2
+jumpt sitei -1
+shiftr 0 <ch>
+sensee 0 <chnopschnopscnhops>
+jumpf 0
+move 3 4
+jumpf sitei -3
+

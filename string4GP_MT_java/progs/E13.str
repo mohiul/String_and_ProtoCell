@@ -1,0 +1,20 @@
+// E13: (chh)_nh + o_n -> (chho)_n + h
+sitei 0 <chhh>
+jumpf 0
+shiftr 0 <chh>    // 0 = chh|(chh)_n h
+jumpf sitei 2        // shift fails at chhh
+sitei 2 <o>       // make sure we have an o
+jumpf 0
+cut 0 1           // 0=chh 1=(chh)_n h
+joinr 0 2         // 0=chho
+move 1 0          // should emit 0
+jump jumpf -1
+sitei 2 <o>       // make sure we have an o
+jumpf 0
+match 0 <chhh>
+jumpf 0
+shiftr 0 <>
+shiftl 0 <h>      // 0=chh|h
+cut 0 1
+joinr 0 2
+

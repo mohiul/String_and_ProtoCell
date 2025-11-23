@@ -1,0 +1,6 @@
+// hho -> h + h + o
+sitei 0 <hho>   // 0 = hho
+shiftr 0 <h>    // 0 = h|ho
+cut 0 1         // 0 = h 1 = ho
+shiftr 1 <o>    // 0 = h 1 = h|o
+cut 1 2         // 0 = 1 1 = h 2 = o

@@ -1,0 +1,4 @@
+// E8: pochoco(chh)_n + h -> pochoco(chh)_n h
+sitei 0 <pochocochh>
+sitei 1 <h>
+joinr 0 1
